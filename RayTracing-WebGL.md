@@ -10,8 +10,18 @@ Implémenter un algorithme de RayTracing en WebGL.
 
 ## Fonctionnalités
 
-
 ### Must have
-  
+
+L'application de base doit permettre de visualiser le résultat de l'algorithme de raytracing, cela veux dire qu'une scène devras avoir un rendu photoréaliste. La scène sera au départ simple : 
+* Une source de lumière  
+* Un objet au centre le la scène ( cube ou sphère)
+Le tout sera placer dans une boite de Cornell
+Le rendu n'est pas en temps réel dans cette version.
+
 ### Nice to have 
+
+* Rendre la application temps réel 
+* Créer de l interaction 
+**
+
 
