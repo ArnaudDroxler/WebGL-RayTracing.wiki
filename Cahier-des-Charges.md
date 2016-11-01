@@ -15,6 +15,7 @@ Implémenter un algorithme de RayTracing en WebGL.
 L'application de base doit permettre de visualiser le résultat de l'algorithme de raytracing, cela veux dire qu'une scène devras avoir un rendu photoréaliste. La scène sera au départ simple : 
 * Une source de lumière  
 * Un objet au centre le la scène ( cube ou sphère)
+
 Le tout sera placer dans une [Boite de Cornell](https://fr.wikipedia.org/wiki/Bo%C3%AEte_de_Cornell)
 Le rendu n'est pas en temps réel dans cette version.
 
