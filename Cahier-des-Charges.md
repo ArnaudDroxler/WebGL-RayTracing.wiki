@@ -16,8 +16,10 @@ L'application de base doit permettre de visualiser le résultat de l'algorithme 
 * Une source de lumière  
 * Un objet au centre le la scène ( cube ou sphère)
 
-Le tout sera placer dans une [Boite de Cornell](https://fr.wikipedia.org/wiki/Bo%C3%AEte_de_Cornell)
+Le tout sera placer dans une [Boite de Cornell](https://fr.wikipedia.org/wiki/Bo%C3%AEte_de_Cornell).
 Le rendu n'est pas en temps réel dans cette version.
+
+
 
 ### Nice to have 
 
